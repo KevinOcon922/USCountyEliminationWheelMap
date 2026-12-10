@@ -1,0 +1,2340 @@
+{
+  "15001": {
+    "name": "Hawaii",
+    "state": "Hawaii",
+    "date": "2026-10-28",
+    "note": "232 elimination\n\n1st Hawaii Elimination\n\n --Season 1 Elimination–\n Number: 1530 Day: 188",
+    "day": "24"
+  },
+  "15003": {
+    "name": "Honolulu",
+    "state": "Hawaii",
+    "date": "2026-11-20",
+    "note": "436 elimination\n\n2nd Hawaii Elimination\n\nHonolulu Eliminated\n\n --Season 1 Elimination–\n Number: 707 Day: 88",
+    "day": "44"
+  },
+  "16003": {
+    "name": "Adams",
+    "state": "Idaho",
+    "date": "2026-11-23",
+    "note": "454 elimination\n\n7th Idaho Elimination\n\n --Season 1 Elimination–\n Number: 998 Day: 123",
+    "day": "46"
+  },
+  "16009": {
+    "name": "Benewah",
+    "state": "Idaho",
+    "date": "2026-10-26",
+    "note": "216 elimination\n\n2nd Idaho Elimination\n\n --Season 1 Elimination–\n Number: 590 Day: 73",
+    "day": "22"
+  },
+  "16011": {
+    "name": "Bingham",
+    "state": "Idaho",
+    "date": "2026-11-19",
+    "note": "424 elimination\n\n6th Idaho Elimination\n\n --Season 1 Elimination–\n Number: 676 Day: 84",
+    "day": "43"
+  },
+  "16039": {
+    "name": "Elmore",
+    "state": "Idaho",
+    "date": "2026-11-12",
+    "note": "362 elimination\n\n5th Idaho Elimination\n\n --Season 1 Elimination–\n Number: 2445 Day: 299",
+    "day": "37"
+  },
+  "16049": {
+    "name": "Idaho",
+    "state": "Idaho",
+    "date": "2026-11-05",
+    "note": "303 elimination\n\n3rd Idaho Elimination\n\n --Season 1 Elimination–\n Number: 775 Day: 97",
+    "day": "31"
+  },
+  "16055": {
+    "name": "Kootenai",
+    "state": "Idaho",
+    "date": "2026-11-27",
+    "note": "505 elimination\n\n10th Idaho Elimination\n\n --Season 1 Elimination–\n Number: 2471 Day: 301",
+    "day": "50"
+  },
+  "16061": {
+    "name": "Lewis",
+    "state": "Idaho",
+    "date": "2026-11-25",
+    "note": "477 elimination\n\n9th Idaho Elimination\n\n --Season 1 Elimination–\n Number: 708 Day: 88",
+    "day": "48"
+  },
+  "16079": {
+    "name": "Shoshone",
+    "state": "Idaho",
+    "date": "2026-11-08",
+    "note": "328 elimination\n\n4th Idaho Elimination\n\n --Season 1 Elimination–\n Number: 2249 Day: 275",
+    "day": "33"
+  },
+  "16081": {
+    "name": "Teton",
+    "state": "Idaho",
+    "date": "2026-10-03",
+    "note": "28th elimination\nFirst Idaho Elimination\n\n--Season 1 Elimination--\nNumber: 892\nDay: 110",
+    "day": "3"
+  },
+  "16087": {
+    "name": "Washington",
+    "state": "Idaho",
+    "date": "2026-11-23",
+    "note": "456 elimination\n\n7th Idaho Elimination\n\n --Season 1 Elimination–\n Number: 2365 Day: 289",
+    "day": "46"
+  },
+  "17011": {
+    "name": "Bureau",
+    "state": "Illinois",
+    "date": "2026-11-17",
+    "note": "406 elimination\n\n18th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 917 Day: 113",
+    "day": "41"
+  },
+  "17017": {
+    "name": "Cass",
+    "state": "Illinois",
+    "date": "2026-11-06",
+    "note": "315 elimination\n\n11th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 2004 Day: 246",
+    "day": "32"
+  },
+  "17031": {
+    "name": "Cook",
+    "state": "Illinois",
+    "date": "2026-11-27",
+    "note": "497 elimination\n\n22nd Illinois Elimination\n\nChicago Eliminated\n\n --Season 1 Elimination–\n Number: 2688 Day: 328",
+    "day": "50"
+  },
+  "17033": {
+    "name": "Crawford",
+    "state": "Illinois",
+    "date": "2026-10-16",
+    "note": "143 elimination\n\n3rd Illinois Elimination\n\n --Season 1 Elimination–\n Number: 2777 Day: 339",
+    "day": "15"
+  },
+  "17035": {
+    "name": "Cumberland",
+    "state": "Illinois",
+    "date": "2026-11-11",
+    "note": "347 elimination\n\n13th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 1590 Day: 195",
+    "day": "35"
+  },
+  "17055": {
+    "name": "Franklin",
+    "state": "Illinois",
+    "date": "2026-10-22",
+    "note": "190 elimination\n\n5th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 1548 Day: 190",
+    "day": "19"
+  },
+  "17059": {
+    "name": "Gallatin",
+    "state": "Illinois",
+    "date": "2026-11-09",
+    "note": "339 elimination\n\n12th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 801 Day: 100",
+    "day": "34"
+  },
+  "17073": {
+    "name": "Henry",
+    "state": "Illinois",
+    "date": "2026-11-17",
+    "note": "404 elimination\n\n17th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 249 Day: 32",
+    "day": "41"
+  },
+  "17075": {
+    "name": "Iroquois",
+    "state": "Illinois",
+    "date": "2026-11-12",
+    "note": "365 elimination\n\n14th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 150 Day: 20",
+    "day": "37"
+  },
+  "17085": {
+    "name": "Jo Daviess",
+    "state": "Illinois",
+    "date": "2026-11-27",
+    "note": "496 elimination\n\n21th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 360 Day: 46",
+    "day": "50"
+  },
+  "17089": {
+    "name": "Kane",
+    "state": "Illinois",
+    "date": "2026-11-04",
+    "note": "296 elimination\n\n10th Illinois Elimination\n\nAurora Eliminated\n\n --Season 1 Elimination–\n Number: 2868 Day: 350",
+    "day": "30"
+  },
+  "17095": {
+    "name": "Knox",
+    "state": "Illinois",
+    "date": "2026-10-05",
+    "note": "39 elimination\n\n1st Illinois Elimination\n\n --Season 1 Elimination–\n Number: 295 Day: 38",
+    "day": "4"
+  },
+  "17101": {
+    "name": "Lawrence",
+    "state": "Illinois",
+    "date": "2026-11-13",
+    "note": "380 elimination\n\n15th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 2296 Day: 281",
+    "day": "38"
+  },
+  "17105": {
+    "name": "Livingston",
+    "state": "Illinois",
+    "date": "2026-11-03",
+    "note": "290 elimination\n\n9th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 961 Day: 118",
+    "day": "29"
+  },
+  "17115": {
+    "name": "Macon",
+    "state": "Illinois",
+    "date": "2026-11-02",
+    "note": "277 elimination\n\n8th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 1724 Day: 211",
+    "day": "28"
+  },
+  "17123": {
+    "name": "Marshall",
+    "state": "Illinois",
+    "date": "2026-11-22",
+    "note": "447 elimination\n\n13th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 2040 Day: 250",
+    "day": "45"
+  },
+  "17129": {
+    "name": "Menard",
+    "state": "Illinois",
+    "date": "2026-11-17",
+    "note": "398 elimination\n\n16th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 171 Day: 23",
+    "day": "40"
+  },
+  "17139": {
+    "name": "Moultrie",
+    "state": "Illinois",
+    "date": "2026-11-22",
+    "note": "450 elimination\n\n20th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 2110 Day: 257",
+    "day": "45"
+  },
+  "17149": {
+    "name": "Pike",
+    "state": "Illinois",
+    "date": "2026-10-23",
+    "note": "194 elimination\n\n6th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 2463 Day: 14",
+    "day": "20"
+  },
+  "17153": {
+    "name": "Pulaski",
+    "state": "Illinois",
+    "date": "2026-10-22",
+    "note": "185 elimination\n\n4th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 2610 Day: 318",
+    "day": "19"
+  },
+  "17179": {
+    "name": "Tazewell",
+    "state": "Illinois",
+    "date": "2026-10-28",
+    "note": "231 elimination\n\n7th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 130 Day: 17",
+    "day": "24"
+  },
+  "17187": {
+    "name": "Warren",
+    "state": "Illinois",
+    "date": "2026-11-19",
+    "note": "423 elimination\n\n19th Illinois Elimination\n\n --Season 1 Elimination–\n Number: 1245 Day: 152",
+    "day": "43"
+  },
+  "17201": {
+    "name": "Winnebago",
+    "state": "Illinois",
+    "date": "2026-10-16",
+    "note": "142 elimination\n\n2nd Illinois Elimination\n\nRockford Eliminated\n --Season 1 Elimination–\n Number: 106 Day: 14",
+    "day": "15"
+  },
+  "18005": {
+    "name": "Bartholomew",
+    "state": "Indiana",
+    "date": "2026-10-22",
+    "note": "181 elimination\n\n5th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 1278 Day: 156",
+    "day": "19"
+  },
+  "18047": {
+    "name": "Franklin",
+    "state": "Indiana",
+    "date": "2026-10-12",
+    "note": "94 elimination\n\n5th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 259 Day: 34",
+    "day": "10"
+  },
+  "18057": {
+    "name": "Hamilton",
+    "state": "Indiana",
+    "date": "2026-11-08",
+    "note": "323 elimination\n\n10th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 450 Day: 56",
+    "day": "33"
+  },
+  "18061": {
+    "name": "Harrison",
+    "state": "Indiana",
+    "date": "2026-10-21",
+    "note": "175 elimination\n\n7th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 2788 Day: 340",
+    "day": "18"
+  },
+  "18067": {
+    "name": "Howard",
+    "state": "Indiana",
+    "date": "2026-10-16",
+    "note": "145 elimination\n\n6th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 127 Day: 17",
+    "day": "15"
+  },
+  "18079": {
+    "name": "Jennings",
+    "state": "Indiana",
+    "date": "2026-11-12",
+    "note": "366 elimination\n\n11th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 2526 Day: 308",
+    "day": "37"
+  },
+  "18117": {
+    "name": "Orange",
+    "state": "Indiana",
+    "date": "2026-11-19",
+    "note": "428 elimination\n\n12th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 1030 Day: 127",
+    "day": "43"
+  },
+  "18125": {
+    "name": "Pike",
+    "state": "Indiana",
+    "date": "2026-10-09",
+    "note": "57 elimination\n\n2nd Indiana Elimination\n\n --Season 1 Elimination–\n Number: 1206 Day: 149",
+    "day": "8"
+  },
+  "18133": {
+    "name": "Putnam",
+    "state": "Indiana",
+    "date": "2026-11-22",
+    "note": "444 elimination\n\n13th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 1058 Day: 130",
+    "day": "45"
+  },
+  "18149": {
+    "name": "Starke",
+    "state": "Indiana",
+    "date": "2026-10-01",
+    "note": "10th elimination\n\nFirst Indiana Elimination\n\n--Season 1 Elimination--\nNumber: 2983\nDay: 363",
+    "day": "1"
+  },
+  "18169": {
+    "name": "Wabash",
+    "state": "Indiana",
+    "date": "2026-10-29",
+    "note": "248 elimination\n\n9th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 1136 Day: 140",
+    "day": "25"
+  },
+  "18181": {
+    "name": "White",
+    "state": "Indiana",
+    "date": "2026-10-11",
+    "note": "85 elimination\n\n4th Indiana Elimination\n\n --Season 1 Elimination–\n Number: 327 Day: 42",
+    "day": "9"
+  },
+  "19017": {
+    "name": "Bremer",
+    "state": "Iowa",
+    "date": "2026-11-05",
+    "note": "305 elimination\n\n9th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 1380 Day: 169",
+    "day": "31"
+  },
+  "19019": {
+    "name": "Buchanan",
+    "state": "Iowa",
+    "date": "2026-10-29",
+    "note": "249 elimination\n\n6th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 1733 Day: 212",
+    "day": "25"
+  },
+  "19021": {
+    "name": "Buena Vista",
+    "state": "Iowa",
+    "date": "2026-11-10",
+    "note": "344 elimination\n\n11th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 3035 Day: 370",
+    "day": "35"
+  },
+  "19059": {
+    "name": "Dickinson",
+    "state": "Iowa",
+    "date": "2026-11-15",
+    "note": "384 elimination\n\n12th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 351 Day: 45",
+    "day": "39"
+  },
+  "19061": {
+    "name": "Dubuque",
+    "state": "Iowa",
+    "date": "2026-11-25",
+    "note": "471 elimination\n\n16th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 2400 Day: 294",
+    "day": "48"
+  },
+  "19083": {
+    "name": "Hardin",
+    "state": "Iowa",
+    "date": "2026-11-02",
+    "note": "272 elimination\n\n8th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 2915 Day: 355",
+    "day": "28"
+  },
+  "19107": {
+    "name": "Keokuk",
+    "state": "Iowa",
+    "date": "2026-11-23",
+    "note": "455 elimination\n\n15th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 213 Day: 28",
+    "day": "46"
+  },
+  "19109": {
+    "name": "Kossuth",
+    "state": "Iowa",
+    "date": "2026-10-22",
+    "note": "184 elimination\n\n5th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 2682 Day: 327",
+    "day": "19"
+  },
+  "19113": {
+    "name": "Linn",
+    "state": "Iowa",
+    "date": "2026-11-10",
+    "note": "341 elimination\n\n10th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 2102 Day: 256",
+    "day": "35"
+  },
+  "19125": {
+    "name": "Marion",
+    "state": "Iowa",
+    "date": "2026-10-07",
+    "note": "53 elimination\n\n1st Iowa Elimination\n\n --Season 1 Elimination–\n Number: 1573 Day: 193",
+    "day": "6"
+  },
+  "19141": {
+    "name": "O'Brien",
+    "state": "Iowa",
+    "date": "2026-11-30",
+    "note": "254 elimination\n\n7th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 1353 Day: 166",
+    "day": "26"
+  },
+  "19147": {
+    "name": "Palo Alto",
+    "state": "Iowa",
+    "date": "2026-10-20",
+    "note": "164 elimination\n\n4th iowa Elimination\n\n --Season 1 Elimination–\n Number: 698 Day: 87",
+    "day": "17"
+  },
+  "19161": {
+    "name": "Sac",
+    "state": "Iowa",
+    "date": "2026-10-08",
+    "note": "65 elimination\n\n2nd Iowa Elimination\n\n --Season 1 Elimination–\n Number: 2977 Day: 363",
+    "day": "7"
+  },
+  "19169": {
+    "name": "Story",
+    "state": "Iowa",
+    "date": "2026-11-23",
+    "note": "452 elimination\n\n14th Iowa Elimination\n\n --Season 1 Elimination–\n Number: 1188 Day: 147",
+    "day": "46"
+  },
+  "19171": {
+    "name": "Tama",
+    "state": "Iowa",
+    "date": "2026-10-20",
+    "note": "161 elimination\n\n3rd Iowa Elimination\n\n --Season 1 Elimination–\n Number: 2786 Day: 340",
+    "day": "17"
+  },
+  "20027": {
+    "name": "Clay",
+    "state": "Kansas",
+    "date": "2026-10-13",
+    "note": "109 elimination\n\n8th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 928 Day: 114",
+    "day": "11"
+  },
+  "20059": {
+    "name": "Franklin",
+    "state": "Kansas",
+    "date": "2026-11-11",
+    "note": "353 elimination\n\n12th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 1696 Day: 207",
+    "day": "36"
+  },
+  "20063": {
+    "name": "Gove",
+    "state": "Kansas",
+    "date": "2026-10-04",
+    "note": "21st elimination\n\nFifth Kansas Elimination\n\n--Season 1 Elimination--\nNumber: 3070\nDay: 374",
+    "day": "4"
+  },
+  "20077": {
+    "name": "Harper",
+    "state": "Kansas",
+    "date": "2026-12-09",
+    "note": "486 elimination\n\n16th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 2239 Day: 274",
+    "day": "49"
+  },
+  "20079": {
+    "name": "Harvey",
+    "state": "Kansas",
+    "date": "2026-10-02",
+    "note": "16th elimination\n\nFourth Kansas Elimination\n\n--Season 1 Elimination--\nNumber: 2532\nDay: 308",
+    "day": "2"
+  },
+  "20091": {
+    "name": "Johnson",
+    "state": "Kansas",
+    "date": "2026-11-05",
+    "note": "304 elimination\n\n11th Kansas Elimination\n\nOverland Park Eliminated\n\n --Season 1 Elimination–\n Number: 3089 Day: 377",
+    "day": "31"
+  },
+  "20101": {
+    "name": "Lane",
+    "state": "Kansas",
+    "date": "2026-10-02",
+    "note": "13th elimination\n\nThird Kansas Elimination\n\n--Season 1 Elimination--\nNumber: 2382\nDay: 291",
+    "day": "2"
+  },
+  "20105": {
+    "name": "Lincoln",
+    "state": "Kansas",
+    "date": "2026-10-01",
+    "note": "4th elimination\n\nFirst Kansas Elimination\n\n--Season 1 Elimination--\nNumber: 820\nDay: 101",
+    "day": "1"
+  },
+  "20129": {
+    "name": "Morton",
+    "state": "Kansas",
+    "date": "2026-11-22",
+    "note": "441 elimination\n\n14th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 1239 Day: 152",
+    "day": "45"
+  },
+  "20131": {
+    "name": "Nemaha",
+    "state": "Kansas",
+    "date": "2026-10-06",
+    "note": "45 elimination\n\n7th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 656 Day: 82",
+    "day": "5"
+  },
+  "20135": {
+    "name": "Ness",
+    "state": "Kansas",
+    "date": "2026-11-20",
+    "note": "435 elimination\n\n13th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 3029 Day: 369",
+    "day": "44"
+  },
+  "20141": {
+    "name": "Osborne",
+    "state": "Kansas",
+    "date": "2026-10-19",
+    "note": "156 elimination\n\n10th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 262 Day: 34",
+    "day": "16"
+  },
+  "20157": {
+    "name": "Republic",
+    "state": "Kansas",
+    "date": "2026-11-25",
+    "note": "476 elimination\n\n15th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 1597 Day: 196",
+    "day": "48"
+  },
+  "20169": {
+    "name": "Saline",
+    "state": "Kansas",
+    "date": "2026-10-16",
+    "note": "148 elimination\n\n9th Kansas Elimination\n\n --Season 1 Elimination–\n Number: 2343 Day: 287",
+    "day": "15"
+  },
+  "20171": {
+    "name": "Scott",
+    "state": "Kansas",
+    "date": "2026-10-01",
+    "note": "9th elimination\n\nSecond Kansas Elimination\n\n--Season 1 Elimination--\nNumber: 215\nDay: 28",
+    "day": "1"
+  },
+  "20173": {
+    "name": "Sedgwick",
+    "state": "Kansas",
+    "date": "2026-10-03",
+    "note": "Wichita Eliminated\n\n27th elimination\n\nSixth Kansas Elimination\n\n--Season 1 Elimination--\nNumber: 1453\nDay: 176",
+    "day": "3"
+  },
+  "21215": {
+    "name": "Spencer",
+    "state": "Kentucky",
+    "date": "2026-10-01",
+    "note": "6th elimination\n\nFirst Kentucky Elimination\n\n--Season 1 Elimination--\nNumber: 224\nDay: 29",
+    "day": "1"
+  },
+  "22023": {
+    "name": "Cameron",
+    "state": "Louisiana",
+    "date": "2026-10-06",
+    "note": "41 elimination\n\n1st Louisiana Elimination\n\n --Season 1 Elimination–\n Number: 2585 Day: 315",
+    "day": "5"
+  },
+  "22031": {
+    "name": "De Soto",
+    "state": "Louisiana",
+    "date": "2026-10-30",
+    "note": "256 elimination\n\n4th Louisiana Elimination\n\n --Season 1 Elimination–\n Number: 1421 Day: 174",
+    "day": "26"
+  },
+  "22033": {
+    "name": "East Baton Rouge",
+    "state": "Louisiana",
+    "date": "2026-11-01",
+    "note": "264 elimination\n\n5th Louisiana Elimination\n\n --Season 1 Elimination–\n Number: 1593 Day: 196",
+    "day": "27"
+  },
+  "22055": {
+    "name": "Lafayette",
+    "state": "Louisiana",
+    "date": "2026-10-28",
+    "note": "234 elimination\n\n3rd Louisiana Elimination\n\nLafayette Eliminated\n\n --Season 1 Elimination–\n Number: 1722 Day: 210",
+    "day": "24"
+  },
+  "22061": {
+    "name": "Lincoln",
+    "state": "Louisiana",
+    "date": "2026-11-01",
+    "note": "269 elimination\n\n6th Louisiana Elimination\n\n --Season 1 Elimination–\n Number: 2478 Day: 302",
+    "day": "27"
+  },
+  "22079": {
+    "name": "Rapides",
+    "state": "Louisiana",
+    "date": "2026-11-13",
+    "note": "372 elimination\n\n8th Louisiana Elimination\n\n --Season 1 Elimination–\n Number: 1205 Day: 149",
+    "day": "38"
+  },
+  "22123": {
+    "name": "West Carroll",
+    "state": "Louisiana",
+    "date": "2026-10-23",
+    "note": "193 elimination\n\n2nd Louisiana Elimination\n\n --Season 1 Elimination–\n Number: 2176 Day: 266",
+    "day": "20"
+  },
+  "22125": {
+    "name": "West Feliciana",
+    "state": "Louisiana",
+    "date": "2026-11-02",
+    "note": "279 elimination\n\n7th Louisiana Elimination\n\n --Season 1 Elimination–\n Number: 2259 Day: 276",
+    "day": "28"
+  },
+  "24001": {
+    "name": "Allegany",
+    "state": "Maryland",
+    "date": "2026-11-24",
+    "note": "465 elimination\n\n4th Maryland Elimination\n\n --Season 1 Elimination–\n Number: 3061 Day: 373\n-Maryland Eliminated-",
+    "day": "47"
+  },
+  "24023": {
+    "name": "Garrett",
+    "state": "Maryland",
+    "date": "2026-11-06",
+    "note": "314 elimination\n\n3rd Maryland Elimination\n\n --Season 1 Elimination–\n Number: 1343 Day: 165",
+    "day": "32"
+  },
+  "24027": {
+    "name": "Howard",
+    "state": "Maryland",
+    "date": "2026-11-27",
+    "note": "509 elimination\n\n5th Maryland Elimination\n\n --Season 1 Elimination–\n Number: 2584 Day: 315",
+    "day": "50"
+  },
+  "24045": {
+    "name": "Wicomico",
+    "state": "Maryland",
+    "date": "2026-10-02",
+    "note": "11th elimination\n\nFirst Maryland Elimination\n\n--Season 1 Elimination--\nNumber: 797\nDay: 99",
+    "day": "2"
+  },
+  "24047": {
+    "name": "Worcester",
+    "state": "Maryland",
+    "date": "2026-10-28",
+    "note": "240 elimination\n\n2nd Maryland Elimination\n\n --Season 1 Elimination–\n Number: 1849 Day: 226",
+    "day": "24"
+  },
+  "25003": {
+    "name": "Berkshire",
+    "state": "Massachusetts",
+    "date": "2026-11-17",
+    "note": "410 elimination\n\n3rd Massachusetts Elimination\n\n --Season 1 Elimination–\n Number: 2386 Day: 292\n(Massachusetts Eliminated)",
+    "day": "41"
+  },
+  "25005": {
+    "name": "Bristol",
+    "state": "Massachusetts",
+    "date": "2026-10-23",
+    "note": "191 elimination\n\n2nd Massachusetts Elimination\n\n --Season 1 Elimination–\n Number: 1861 Day: 228",
+    "day": "20"
+  },
+  "25027": {
+    "name": "Worcester",
+    "state": "Massachusetts",
+    "date": "2026-10-12",
+    "note": "93 elimination\n\n1st Massachusetts Elimination\n\n --Season 1 Elimination–\n Number:992 Day: 122",
+    "day": "10"
+  },
+  "26017": {
+    "name": "Bay",
+    "state": "Michigan",
+    "date": "2026-10-15",
+    "note": "130 elimination\n\n4th Michigan Elimination\n\n --Season 1 Elimination–\n Number: 420 Day: 52",
+    "day": "13"
+  },
+  "26047": {
+    "name": "Emmet",
+    "state": "Michigan",
+    "date": "2026-10-03",
+    "note": "26th elimination\n\nSecond Michigan Elimination\n\n--Season 1 Elimination--\nNumber: 920\nDay: 113",
+    "day": "3"
+  },
+  "26067": {
+    "name": "Ionia",
+    "state": "Michigan",
+    "date": "2026-10-25",
+    "note": "208 elimination\n\n8th Michigan Elimination\n\n --Season 1 Elimination–\n Number: 304 Day: 39",
+    "day": "21"
+  },
+  "26087": {
+    "name": "Lapeer",
+    "state": "Michigan",
+    "date": "2026-11-10",
+    "note": "349 elimination\n\n9th Michigan Elimination\n\n --Season 1 Elimination–\n Number: 1648 Day: 201",
+    "day": "35"
+  },
+  "26099": {
+    "name": "Macomb",
+    "state": "Michigan",
+    "date": "2026-10-20",
+    "note": "167 elimination\n\n6th Michigan Elimination\n\n --Season 1 Elimination–\n Number: 1382 Day: 169",
+    "day": "17"
+  },
+  "26103": {
+    "name": "Marquette",
+    "state": "Michigan",
+    "date": "2026-10-12",
+    "note": "100 elimination\n\n3rd Michigan Elimination\n\n --Season 1 Elimination–\n Number: 1569 Day: 193",
+    "day": "10"
+  },
+  "26107": {
+    "name": "Mecosta",
+    "state": "Michigan",
+    "date": "2026-10-02",
+    "note": "15th elimination\n\nFirst Michigan Elimination\n\n--Season 1 Elimination--\nNumber: 2953\nDay: 360",
+    "day": "2"
+  },
+  "26115": {
+    "name": "Monroe",
+    "state": "Michigan",
+    "date": "2026-10-19",
+    "note": "152 elimination\n\n5th Michigan Elimination\n\n --Season 1 Elimination–\n Number: 2620 Day: 319",
+    "day": "16"
+  },
+  "26137": {
+    "name": "Otsego",
+    "state": "Michigan",
+    "date": "2026-11-27",
+    "note": "499 elimination\n\n10th Michigan Elimination\n\n --Season 1 Elimination–\n Number: 2196 Day: 268",
+    "day": "50"
+  },
+  "26143": {
+    "name": "Roscommon",
+    "state": "Michigan",
+    "date": "2026-10-23",
+    "note": "200 elimination\n\n7th Michigan Elimination\n\n --Season 1 Elimination–\n Number: 1669 Day: 204",
+    "day": "20"
+  },
+  "27029": {
+    "name": "Clearwater",
+    "state": "Minnesota",
+    "date": "2026-10-14",
+    "note": "119 elimination\n\n2nd Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 2938 Day: 358",
+    "day": "12"
+  },
+  "27069": {
+    "name": "Kittson",
+    "state": "Minnesota",
+    "date": "2026-10-16",
+    "note": "149 elimination\n\n3rd Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 2906 Day: 354",
+    "day": "15"
+  },
+  "27071": {
+    "name": "Koochiching",
+    "state": "Minnesota",
+    "date": "2026-11-16",
+    "note": "368 elimination\n\n7th Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 470 Day: 58",
+    "day": "390"
+  },
+  "27075": {
+    "name": "Lake",
+    "state": "Minnesota",
+    "date": "2026-11-17",
+    "note": "368 elimination\n\n8th Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 2726 Day: 333",
+    "day": "40"
+  },
+  "27095": {
+    "name": "Mille Lacs",
+    "state": "Minnesota",
+    "date": "2026-11-19",
+    "note": "430 elimination\n\n9th Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 1863 Day: 228",
+    "day": "43"
+  },
+  "27107": {
+    "name": "Norman",
+    "state": "Minnesota",
+    "date": "2026-10-27",
+    "note": "228 elimination\n\n4th Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 131 Day: 17",
+    "day": "23"
+  },
+  "27125": {
+    "name": "Red Lake",
+    "state": "Minnesota",
+    "date": "2026-11-04",
+    "note": "299 elimination\n\n5th Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 2336 Day: 286",
+    "day": "30"
+  },
+  "27149": {
+    "name": "Stevens",
+    "state": "Minnesota",
+    "date": "2026-10-08",
+    "note": "64 elimination\n\n1st Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 766 Day: 95",
+    "day": "7"
+  },
+  "27153": {
+    "name": "Todd",
+    "state": "Minnesota",
+    "date": "2026-11-12",
+    "note": "368 elimination\n\n6th Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 602 Day: 75",
+    "day": "37"
+  },
+  "29099": {
+    "name": "Jefferson",
+    "state": "Missouri",
+    "date": "2026-10-02",
+    "note": "18th elimination\n\nFirst Missouri Elimination\n\n--Season 1 Elimination--\nNumber: 2807\nDay: 343",
+    "day": "2"
+  },
+  "30011": {
+    "name": "Carter",
+    "state": "Montana",
+    "date": "2026-11-08",
+    "note": "327 elimination\n\n5th Montana Elimination\n\n --Season 1 Elimination–\n Number: 1240 Day: 152",
+    "day": "33"
+  },
+  "30019": {
+    "name": "Daniels",
+    "state": "Montana",
+    "date": "2026-10-14",
+    "note": "114 elimination\n\n1st Montana Elimination\n\n --Season 1 Elimination–\n Number: 1535 Day: 189",
+    "day": "12"
+  },
+  "30051": {
+    "name": "Liberty",
+    "state": "Montana",
+    "date": "2026-11-27",
+    "note": "500 elimination\n\n8th Montana Elimination\n\n --Season 1 Elimination–\n Number: 2960 Day: 360",
+    "day": "50"
+  },
+  "30059": {
+    "name": "Meagher",
+    "state": "Montana",
+    "date": "2026-11-19",
+    "note": "426 elimination\n\n7th Montana Elimination\n\n --Season 1 Elimination–\n Number: 2559 Day: 312",
+    "day": "43"
+  },
+  "30065": {
+    "name": "Musselshell",
+    "state": "Montana",
+    "date": "2026-11-06",
+    "note": "320 elimination\n\n4th Montana Elimination\n\n --Season 1 Elimination–\n Number: 2624 Day: 320",
+    "day": "32"
+  },
+  "30071": {
+    "name": "Phillips",
+    "state": "Montana",
+    "date": "2026-11-13",
+    "note": "374 elimination\n\n6th Montana Elimination\n\n --Season 1 Elimination–\n Number: 1914 Day: 234",
+    "day": "38"
+  },
+  "30077": {
+    "name": "Powell",
+    "state": "Montana",
+    "date": "2026-11-05",
+    "note": "309 elimination\n\n3rd Montana Elimination\n\n --Season 1 Elimination–\n Number: 3072 Day: 374",
+    "day": "31"
+  },
+  "30105": {
+    "name": "Valley",
+    "state": "Montana",
+    "date": "2026-10-22",
+    "note": "187 elimination\n\n2nd Montana Elimination\n\n --Season 1 Elimination–\n Number: 1052 Day: 130",
+    "day": "19"
+  },
+  "31005": {
+    "name": "Arthur",
+    "state": "Nebraska",
+    "date": "2026-10-21",
+    "note": "176 elimination\n\n5th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 435 Day: 54",
+    "day": "18"
+  },
+  "31013": {
+    "name": "Box Butte",
+    "state": "Nebraska",
+    "date": "2026-10-11",
+    "note": "83 elimination\n\n3rd Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 2558 Day: 312",
+    "day": "9"
+  },
+  "31031": {
+    "name": "Cherry",
+    "state": "Nebraska",
+    "date": "2026-11-01",
+    "note": "268 elimination\n\n8th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 233 Day: 30",
+    "day": "27"
+  },
+  "31049": {
+    "name": "Deuel",
+    "state": "Nebraska",
+    "date": "2026-11-15",
+    "note": "383 elimination\n\n10th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 2609 Day: 318",
+    "day": "39"
+  },
+  "31051": {
+    "name": "Dixon",
+    "state": "Nebraska",
+    "date": "2026-11-27",
+    "note": "515 elimination\n\n15th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 477 Day: 59",
+    "day": "50"
+  },
+  "31061": {
+    "name": "Franklin",
+    "state": "Nebraska",
+    "date": "2026-10-22",
+    "note": "186 elimination\n\n6th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 640 Day: 80",
+    "day": "19"
+  },
+  "31063": {
+    "name": "Frontier",
+    "state": "Nebraska",
+    "date": "2026-10-07",
+    "note": "55 elimination\n\n1st Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 1342 Day: 164",
+    "day": "6"
+  },
+  "31065": {
+    "name": "Furnas",
+    "state": "Nebraska",
+    "date": "2026-10-15",
+    "note": "129 elimination\n\n4th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 1918 Day: 235",
+    "day": "13"
+  },
+  "31071": {
+    "name": "Garfield",
+    "state": "Nebraska",
+    "date": "2026-11-27",
+    "note": "503 elimination\n\n13th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 1080 Day: 133",
+    "day": "50"
+  },
+  "31077": {
+    "name": "Greeley",
+    "state": "Nebraska",
+    "date": "2026-11-18",
+    "note": "415 elimination\n\n11th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 2068 Day: 252",
+    "day": "42"
+  },
+  "31119": {
+    "name": "Madison",
+    "state": "Nebraska",
+    "date": "2026-12-22",
+    "note": "446 elimination\n\n12th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 2920 Day: 355",
+    "day": "45"
+  },
+  "31121": {
+    "name": "Merrick",
+    "state": "Nebraska",
+    "date": "2026-10-08",
+    "note": "66 elimination\n\n2nd Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 837 Day: 103",
+    "day": "7"
+  },
+  "31129": {
+    "name": "Nuckolls",
+    "state": "Nebraska",
+    "date": "2026-11-01",
+    "note": "262 elimination\n\n7th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 804 Day: 100",
+    "day": "27"
+  },
+  "31153": {
+    "name": "Sarpy",
+    "state": "Nebraska",
+    "date": "2026-12-27",
+    "note": "514 elimination\n\n14th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 2240 Day: 274",
+    "day": "50"
+  },
+  "31155": {
+    "name": "Saunders",
+    "state": "Nebraska",
+    "date": "2026-11-08",
+    "note": "326 elimination\n\n9th Nebraska Elimination\n\n --Season 1 Elimination–\n Number: 473 Day: 59",
+    "day": "33"
+  },
+  "32001": {
+    "name": "Churchill",
+    "state": "Nevada",
+    "date": "2026-10-09",
+    "note": "79 elimination\n\n1st Nevada Elimination\n\n --Season 1 Elimination–\n Number: 2763 Day: 337",
+    "day": "8"
+  },
+  "32003": {
+    "name": "Clark",
+    "state": "Nevada",
+    "date": "2026-10-25",
+    "note": "202 elimination\n\n2nd Nevada Elimination\n\nLas Vegas Eliminated\n\n --Season 1 Elimination–\n Number: 888 Day: 109",
+    "day": "21"
+  },
+  "33017": {
+    "name": "Strafford",
+    "state": "New Hampshire",
+    "date": "2026-11-12",
+    "note": "474 elimination\n\n1st New Hampshire Elimination\n\n --Season 1 Elimination–\n Number: 178 Day: 23",
+    "day": "48"
+  },
+  "34007": {
+    "name": "Camden",
+    "state": "New Jersey",
+    "date": "2026-11-27",
+    "note": "504 elimination\n\n5th New Jersey Elimination\n\n --Season 1 Elimination–\n Number: 2230 Day: 272",
+    "day": "50"
+  },
+  "34009": {
+    "name": "Cape May",
+    "state": "New Jersey",
+    "date": "2026-10-06",
+    "note": "46 elimination\n\n2nd New Jersey Elimination\n\n --Season 1 Elimination–\n Number: 1468 Day: 180",
+    "day": "5"
+  },
+  "34019": {
+    "name": "Hunterdon",
+    "state": "New Jersey",
+    "date": "2026-10-06",
+    "note": "43 elimination\n\n1st New Jersey Elimination\n\n --Season 1 Elimination–\n Number: 27 Day: 4",
+    "day": "5"
+  },
+  "34021": {
+    "name": "Mercer",
+    "state": "New Jersey",
+    "date": "2026-11-05",
+    "note": "301 elimination\n\n4th New Jersey Elimination\n\nTrenton Eliminated\n\n --Season 1 Elimination–\n Number: 1624 Day: 200",
+    "day": "31"
+  },
+  "34025": {
+    "name": "Monmouth",
+    "state": "New Jersey",
+    "date": "2026-11-02",
+    "note": "271 elimination\n\n3rd New Jersey Elimination\n\n --Season 1 Elimination–\n Number: 1589 Day: 195",
+    "day": "28"
+  },
+  "35021": {
+    "name": "Harding",
+    "state": "New Mexico",
+    "date": "2026-10-20",
+    "note": "163 elimination\n\n2nd New Mexico Elimination\n\n --Season 1 Elimination–\n Number: 2312 Day: 283",
+    "day": "17"
+  },
+  "35023": {
+    "name": "Hidalgo",
+    "state": "New Mexico",
+    "date": "2026-10-20",
+    "note": "168 elimination\n\n3rd New Mexico Elimination\n\n --Season 1 Elimination–\n Number: 1477 Day: 181",
+    "day": "17"
+  },
+  "35033": {
+    "name": "Mora",
+    "state": "New Mexico",
+    "date": "2026-10-26",
+    "note": "214 elimination\n\n4th New Mexico Elimination\n\n --Season 1 Elimination–\n Number: @ Day: @",
+    "day": "22"
+  },
+  "35043": {
+    "name": "Sandoval",
+    "state": "New Mexico",
+    "date": "2026-10-20",
+    "note": "162 elimination\n1st New Mexico Elimination\n\n --Season 1 Elimination–\n Number: 905 Day: 111",
+    "day": "17"
+  },
+  "35049": {
+    "name": "Santa Fe",
+    "state": "New Mexico",
+    "date": "2026-11-13",
+    "note": "377 elimination\n\n5th New Mexico Elimination\n\nSanta Fe Eliminated\n\n --Season 1 Elimination–\n Number: 2808 Day: 343",
+    "day": "38"
+  },
+  "36007": {
+    "name": "Broome",
+    "state": "New York",
+    "date": "2026-10-22",
+    "note": "188 elimination\n\n4th New York Elimination\n\n --Season 1 Elimination–\n Number: 1253 Day: 153",
+    "day": "19"
+  },
+  "36013": {
+    "name": "Chautauqua",
+    "state": "New York",
+    "date": "2026-10-23",
+    "note": "195 elimination\n\n5th New York Elimination\n\n --Season 1 Elimination–\n Number: 2974 Day: 362",
+    "day": "20"
+  },
+  "36035": {
+    "name": "Fulton",
+    "state": "New York",
+    "date": "2026-11-17",
+    "note": "409 elimination\n\n8th New York Elimination\n\n --Season 1 Elimination–\n Number: 2313 Day: 283",
+    "day": "41"
+  },
+  "36037": {
+    "name": "Genesee",
+    "state": "New York",
+    "date": "2026-11-15",
+    "note": "385 elimination\n\n7th New York Elimination\n\n --Season 1 Elimination–\n Number: 734 Day: 91",
+    "day": "39"
+  },
+  "36049": {
+    "name": "Lewis",
+    "state": "New York",
+    "date": "2026-10-21",
+    "note": "178 elimination\n\n3rd New York Elimination\n\n --Season 1 Elimination–\n Number: 228 Day: 30",
+    "day": "18"
+  },
+  "36055": {
+    "name": "Monroe",
+    "state": "New York",
+    "date": "2026-10-11",
+    "note": "84 elimination\n\n1st New York Elimination\n\nRochester Eliminated\n\n --Season 1 Elimination–\n Number: 1971 Day: 242",
+    "day": "9"
+  },
+  "36061": {
+    "name": "New York",
+    "state": "New York",
+    "date": "2026-11-24",
+    "note": "469 elimination\n\n9th New York Elimination\n\n --Season 1 Elimination–\n Number: 2922 Day: 356",
+    "day": "47"
+  },
+  "36077": {
+    "name": "Otsego",
+    "state": "New York",
+    "date": "2026-10-13",
+    "note": "102 elimination\n\n2nd New York Elimination\n\n --Season 1 Elimination–\n Number: 1163 Day: 144",
+    "day": "11"
+  },
+  "36083": {
+    "name": "Rensselaer",
+    "state": "New York",
+    "date": "2026-11-06",
+    "note": "311 elimination\n\n6th New York Elimination\n\n --Season 1 Elimination–\n Number: 1566 Day: 192",
+    "day": "32"
+  },
+  "38039": {
+    "name": "Griggs",
+    "state": "North Dakota",
+    "date": "2026-10-02",
+    "note": "20th elimination\n\nSecond North Dakota Elimination\n\n--Season 1 Elimination--\nNumber: 1289\nDay: 158",
+    "day": "2"
+  },
+  "38049": {
+    "name": "McHenry",
+    "state": "North Dakota",
+    "date": "2026-11-26",
+    "note": "488 elimination\n\n8th North Daktoa Elimination\n\n --Season 1 Elimination–\n Number: 2344 Day: 287",
+    "day": "49"
+  },
+  "38051": {
+    "name": "McIntosh",
+    "state": "North Dakota",
+    "date": "2026-10-23",
+    "note": "197 elimination\n\n6th North Dakota Elimination\n\n --Season 1 Elimination–\n Number: 443 Day: 55",
+    "day": "20"
+  },
+  "38067": {
+    "name": "Pembina",
+    "state": "North Dakota",
+    "date": "2026-11-26",
+    "note": "481 elimination\n\n7th North Dakota Elimination\n\n --Season 1 Elimination–\n Number: 2489 Day: 303",
+    "day": "49"
+  },
+  "38073": {
+    "name": "Ransom",
+    "state": "North Dakota",
+    "date": "2026-10-19",
+    "note": "153 elimination\n\n5th North Dakota Elimination\n\n --Season 1 Elimination–\n Number: 3057 Day: 373\n-North Dakota Eliminated-",
+    "day": "16"
+  },
+  "38089": {
+    "name": "Stark",
+    "state": "North Dakota",
+    "date": "2026-10-02",
+    "note": "17th elimination\n\nFirst North Dakota Elimination\n\n--Season 1 Elimination--\nNumber: 1459\nDay: 179",
+    "day": "2"
+  },
+  "38091": {
+    "name": "Steele",
+    "state": "North Dakota",
+    "date": "2026-12-07",
+    "note": "91 elimination\n\n4th North Dakota Elimination\n\n --Season 1 Elimination–\n Number: 2978 Day: 363",
+    "day": "10"
+  },
+  "38097": {
+    "name": "Traill",
+    "state": "North Dakota",
+    "date": "2026-10-05",
+    "note": "37 elimination\n\n3rd North Dakota Elimination\n\n --Season 1 Elimination–\n Number: 366 Day: 47",
+    "day": "4"
+  },
+  "38103": {
+    "name": "Wells",
+    "state": "North Dakota",
+    "date": "2026-11-27",
+    "note": "502 elimination\n\n9th North Dakota Elimination\n\n --Season 1 Elimination–\n Number: 2636 Day: 321",
+    "day": "50"
+  },
+  "39025": {
+    "name": "Clermont",
+    "state": "Ohio",
+    "date": "2026-11-08",
+    "note": "330 elimination\n\n6th Ohio Elimination\n\n --Season 1 Elimination–\n Number: 1167 Day: 144",
+    "day": "33"
+  },
+  "39027": {
+    "name": "Clinton",
+    "state": "Ohio",
+    "date": "2026-11-27",
+    "note": "494 elimination\n\n11th Ohio Elimination\n\n --Season 1 Elimination–\n Number: 2141 Day: 261",
+    "day": "50"
+  },
+  "39031": {
+    "name": "Coshocton",
+    "state": "Ohio",
+    "date": "2026-10-27",
+    "note": "222 elimination\n\n3rd Ohio Elimination\n\n --Season 1 Elimination–\n Number: 2082 Day: 254",
+    "day": "23"
+  },
+  "39057": {
+    "name": "Greene",
+    "state": "Ohio",
+    "date": "2026-10-30",
+    "note": "259 elimination\n\n3rd Ohio Elimination\n\n --Season 1 Elimination–\n Number: 2936 Day: 357",
+    "day": "26"
+  },
+  "39073": {
+    "name": "Hocking",
+    "state": "Ohio",
+    "date": "2026-11-18",
+    "note": "413 elimination\n\n8th Ohio Elimination\n\n --Season 1 Elimination–\n Number: 1347 Day: 165",
+    "day": "42"
+  },
+  "39101": {
+    "name": "Marion",
+    "state": "Ohio",
+    "date": "2026-11-03",
+    "note": "286 elimination\n\n5th Ohio Elimination\n\n --Season 1 Elimination–\n Number: 1167 Day: 144",
+    "day": "29"
+  },
+  "39109": {
+    "name": "Miami",
+    "state": "Ohio",
+    "date": "2026-11-23",
+    "note": "458 elimination\n\n10th Ohio Elimination\n\n --Season 1 Elimination–\n Number: 343 Day: 44",
+    "day": "46"
+  },
+  "39115": {
+    "name": "Morgan",
+    "state": "Ohio",
+    "date": "2026-11-23",
+    "note": "451 elimination\n\n9th Ohio Elimination\n\n --Season 1 Elimination–\n Number: 2058 Day: 251",
+    "day": "46"
+  },
+  "39123": {
+    "name": "Ottawa",
+    "state": "Ohio",
+    "date": "2026-10-21",
+    "note": "180 elimination\n\n2nd Minnesota Elimination\n\n --Season 1 Elimination–\n Number: 2861 Day: 350",
+    "day": "18"
+  },
+  "39145": {
+    "name": "Scioto",
+    "state": "Ohio",
+    "date": "2026-11-15",
+    "note": "386 elimination\n\n7th Ohio Elimination\n\n --Season 1 Elimination–\n Number: 1944 Day: 238",
+    "day": "39"
+  },
+  "39169": {
+    "name": "Wayne",
+    "state": "Ohio",
+    "date": "2026-10-05",
+    "note": "33 elimination\n\n1st Ohio Elimination\n\n --Season 1 Elimination–\n Number: 394 Day: 50",
+    "day": "4"
+  },
+  "40063": {
+    "name": "Hughes",
+    "state": "Oklahoma",
+    "date": "2026-11-05",
+    "note": "306 elimination\n\n3rd Oklahoma Elimination\n\n --Season 1 Elimination–\n Number: @ Day: @",
+    "day": "31"
+  },
+  "40079": {
+    "name": "Le Flore",
+    "state": "Oklahoma",
+    "date": "2026-11-23",
+    "note": "460 elimination\n\n5th Oklahoma Elimination\n\n --Season 1 Elimination–\n Number: 1224 Day: 150",
+    "day": "46"
+  },
+  "40097": {
+    "name": "Mayes",
+    "state": "Oklahoma",
+    "date": "2026-10-05",
+    "note": "31 elimination\n\n2nd Oklahoma Elimination\n\n --Season 1 Elimination–\n Number: 838 Day: 103",
+    "day": "4"
+  },
+  "40111": {
+    "name": "Okmulgee",
+    "state": "Oklahoma",
+    "date": "2026-10-03",
+    "note": "22nd elimination\n\nFirst Oklahoma Elimination\n\n--Season 1 Elimination--\nNumber: 1764\nDay: 216",
+    "day": "3"
+  },
+  "40115": {
+    "name": "Ottawa",
+    "state": "Oklahoma",
+    "date": "2026-11-08",
+    "note": "329 elimination\n\n4th Oklahoma Elimination\n\n --Season 1 Elimination–\n Number: 2197 Day: 268",
+    "day": "33"
+  },
+  "41005": {
+    "name": "Clackamas",
+    "state": "Oregon",
+    "date": "2026-10-16",
+    "note": "131 elimination\n\n3rd Oregon Elimination\n\n --Season 1 Elimination–\n Number: 2242 Day: 274",
+    "day": "14"
+  },
+  "41009": {
+    "name": "Columbia",
+    "state": "Oregon",
+    "date": "2026-10-19",
+    "note": "154 elimination\n\n4th Oregon Elimination\n\n --Season 1 Elimination–\n Number: 1890 Day: 231",
+    "day": "16"
+  },
+  "41045": {
+    "name": "Malheur",
+    "state": "Oregon",
+    "date": "2026-10-26",
+    "note": "212 elimination\n\n5th Oregon Elimination\n\n --Season 1 Elimination–\n Number: 832 Day: 102",
+    "day": "22"
+  },
+  "41049": {
+    "name": "Morrow",
+    "state": "Oregon",
+    "date": "2026-11-01",
+    "note": "261 elimination\n\n6th Oregon Elimination\n\n --Season 1 Elimination–\n Number: 758 Day: 94",
+    "day": "27"
+  },
+  "41061": {
+    "name": "Union",
+    "state": "Oregon",
+    "date": "2026-10-15",
+    "note": "125 elimination\n\n2nd Oregon Elimination\n\n --Season 1 Elimination–\n Number: 2423 Day: 296",
+    "day": "13"
+  },
+  "41067": {
+    "name": "Washington",
+    "state": "Oregon",
+    "date": "2026-10-12",
+    "note": "98 elimination\n\n1st Oregon Elimination\n\n --Season 1 Elimination–\n Number: 2679 Day: 327",
+    "day": "10"
+  },
+  "42017": {
+    "name": "Bucks",
+    "state": "Pennsylvania",
+    "date": "2026-10-26",
+    "note": "219 elimination\n\n4th Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 507 Day: 63",
+    "day": "22"
+  },
+  "42039": {
+    "name": "Crawford",
+    "state": "Pennsylvania",
+    "date": "2026-10-14",
+    "note": "117 elimination\n\n3rd Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 2901 Day: 353",
+    "day": "12"
+  },
+  "42073": {
+    "name": "Lawrence",
+    "state": "Pennsylvania",
+    "date": "2026-10-09",
+    "note": "76 elimination\n\n2nd Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 1880 Day: 230",
+    "day": "8"
+  },
+  "42083": {
+    "name": "McKean",
+    "state": "Pennsylvania",
+    "date": "2026-10-29",
+    "note": "247 elimination\n\n7th Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 55 Day: 8",
+    "day": "25"
+  },
+  "42087": {
+    "name": "Mifflin",
+    "state": "Pennsylvania",
+    "date": "2026-11-19",
+    "note": "429 elimination\n\n10th Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 226 Day: 29",
+    "day": "43"
+  },
+  "42093": {
+    "name": "Montour",
+    "state": "Pennsylvania",
+    "date": "2026-11-12",
+    "note": "363 elimination\n\n9th Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 1097 Day: 135",
+    "day": "37"
+  },
+  "42099": {
+    "name": "Perry",
+    "state": "Pennsylvania",
+    "date": "2026-10-27",
+    "note": "224 elimination\n\n5th Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 2932 Day: 357",
+    "day": "23"
+  },
+  "42107": {
+    "name": "Schuylkill",
+    "state": "Pennsylvania",
+    "date": "2026-10-05",
+    "note": "32 elimination\n\n1st Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 2921 Day: 356",
+    "day": "4"
+  },
+  "42113": {
+    "name": "Sullivan",
+    "state": "Pennsylvania",
+    "date": "2026-10-29",
+    "note": "250 elimination\n\n8th Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 2484 Day: 303",
+    "day": "25"
+  },
+  "42131": {
+    "name": "Wyoming",
+    "state": "Pennsylvania",
+    "date": "2026-10-28",
+    "note": "237 elimination\n\n6th Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 2569 Day: 313",
+    "day": "24"
+  },
+  "42133": {
+    "name": "York",
+    "state": "Pennsylvania",
+    "date": "2026-11-25",
+    "note": "473 elimination\n\n11th Pennsylvania Elimination\n\n --Season 1 Elimination–\n Number: 2522 Day: 307",
+    "day": "48"
+  },
+  "44005": {
+    "name": "Newport",
+    "state": "Rhode Island",
+    "date": "2026-11-02",
+    "note": "276 elimination\n\n1st Rhode Island Elimination\n\n --Season 1 Elimination–\n Number: 1193 Day: 147",
+    "day": "28"
+  },
+  "45023": {
+    "name": "Chester",
+    "state": "South Carolina",
+    "date": "2026-10-12",
+    "note": "96 elimination\n\n3rd South Carolina Elimination\n\n --Season 1 Elimination–\n Number: 3106 Day: 379",
+    "day": "10"
+  },
+  "45041": {
+    "name": "Florence",
+    "state": "South Carolina",
+    "date": "2026-10-27",
+    "note": "229 elimination\n\n4th South Carolina Elimination\n\n --Season 1 Elimination–\n Number: 1048 Day: 129",
+    "day": "23"
+  },
+  "45057": {
+    "name": "Lancaster",
+    "state": "South Carolina",
+    "date": "2026-11-13",
+    "note": "378 elimination\n\n5th South Carolina Elimination\n\n --Season 1 Elimination–\n Number: 2067 Day: 252",
+    "day": "38"
+  },
+  "45065": {
+    "name": "McCormick",
+    "state": "South Carolina",
+    "date": "2026-10-09",
+    "note": "80 elimination\n\n2nd South Carolina Elimination\n\n --Season 1 Elimination–\n Number: 535 Day: 67",
+    "day": "8"
+  },
+  "45079": {
+    "name": "Richland",
+    "state": "South Carolina",
+    "date": "2026-11-09",
+    "note": "75 elimination\n\n1st South Carolina Elimination\n\nColumbia Eliminated\n\n --Season 1 Elimination–\n Number: 2012 Day: 247",
+    "day": "8"
+  },
+  "45081": {
+    "name": "Saluda",
+    "state": "South Carolina",
+    "date": "2026-11-25",
+    "note": "479 elimination\n\n6th South Carolina Elimination\n\n --Season 1 Elimination–\n Number: 1743 Day: 213",
+    "day": "48"
+  },
+  "46005": {
+    "name": "Beadle",
+    "state": "South Dakota",
+    "date": "2026-11-09",
+    "note": "337 elimination\n\n6th South Dakota Elimination\n\n --Season 1 Elimination–\n Number: 3059 Day: 373",
+    "day": "34"
+  },
+  "46011": {
+    "name": "Brookings",
+    "state": "South Dakota",
+    "date": "2026-11-24",
+    "note": "462 elimination\n\n7th South Dakota Elimination\n\n --Season 1 Elimination–\n Number: 3112 Day: 379",
+    "day": "47"
+  },
+  "46049": {
+    "name": "Faulk",
+    "state": "South Dakota",
+    "date": "2026-10-16",
+    "note": "144 elimination\n\n2nd South Dakota Elimination\n\n --Season 1 Elimination–\n Number: 1635 Day: 200",
+    "day": "15"
+  },
+  "46075": {
+    "name": "Jones",
+    "state": "South Dakota",
+    "date": "2026-10-16",
+    "note": "146 elimination\n\n3rd South Dakota Elimination\n\n --Season 1 Elimination–\n Number: 1083 Day: 134",
+    "day": "15"
+  },
+  "46099": {
+    "name": "Minnehaha",
+    "state": "South Dakota",
+    "date": "2026-10-07",
+    "note": "56 elimination\n\n1st South Dakota Elimination\n\nSioux Falls Eliminated\n\n --Season 1 Elimination–\n Number: 897 Day: 110",
+    "day": "6"
+  },
+  "46107": {
+    "name": "Potter",
+    "state": "South Dakota",
+    "date": "2026-11-06",
+    "note": "318 elimination\n\n5th South Dakota Elimination\n\n --Season 1 Elimination–\n Number: 519 Day: 65",
+    "day": "32"
+  },
+  "46111": {
+    "name": "Sanborn",
+    "state": "South Dakota",
+    "date": "2026-11-26",
+    "note": "489 elimination\n\n8th South Dakota Elimination\n\n --Season 1 Elimination–\n Number: 682 Day: 85",
+    "day": "49"
+  },
+  "46123": {
+    "name": "Tripp",
+    "state": "South Dakota",
+    "date": "2026-10-26",
+    "note": "220 elimination\n\n4th South Dakota Elimination\n\n --Season 1 Elimination–\n Number: 1726 Day: 211",
+    "day": "22"
+  },
+  "47131": {
+    "name": "Obion",
+    "state": "Tennessee",
+    "date": "2026-10-01",
+    "note": "3rd elimination\n\nFirst Tennessee Elimination\n\n--Season 1 Elimination--\nNumber: 2555\nDay: 311",
+    "day": "1"
+  },
+  "48077": {
+    "name": "Clay",
+    "state": "Texas",
+    "date": "2026-10-01",
+    "note": "7th Elimination\n\nSecond Texas Elimination\n\n--Season 1 Elimination--\nNumber: 3138\nDay: 383\n-Last Texas County Season 1-",
+    "day": "1"
+  },
+  "48119": {
+    "name": "Delta",
+    "state": "Texas",
+    "date": "2026-10-02",
+    "note": "12th elimination\n\nThird Texas Elimination\n\n--Season 1 Elimination--\nNumber: 973\nDay: 120",
+    "day": "2"
+  },
+  "48289": {
+    "name": "Leon",
+    "state": "Texas",
+    "date": "2026-10-01",
+    "note": "5th elimination\n\nFirst Texas Elimination\n\n--Season 1 Elimination--\nNumber: 515\nDay: 64",
+    "day": "1"
+  },
+  "49009": {
+    "name": "Daggett",
+    "state": "Utah",
+    "date": "2026-10-11",
+    "note": "89 elimination\n\n3rd Utah Elimination\n\n --Season 1 Elimination–\n Number: 2627 Day: 320",
+    "day": "9"
+  },
+  "49011": {
+    "name": "Davis",
+    "state": "Utah",
+    "date": "2026-10-02",
+    "note": "14th elimination\n\nFirst Utah Elimination\n\n--Season 1 Elimination--\nNumber: 1867\nDay: 229",
+    "day": "2"
+  },
+  "49019": {
+    "name": "Grand",
+    "state": "Utah",
+    "date": "2026-10-21",
+    "note": "171 elimination\n\n6th Utah Elimination\n\n --Season 1 Elimination–\n Number: 1949 Day: 239",
+    "day": "18"
+  },
+  "49029": {
+    "name": "Morgan",
+    "state": "Utah",
+    "date": "2026-10-03",
+    "note": "22nd elimination\n\nSecond Utah Elimination\n\n--Season 1 Elimination--\nNumber: 2419\nDay: 296",
+    "day": "3"
+  },
+  "49033": {
+    "name": "Rich",
+    "state": "Utah",
+    "date": "2026-11-13",
+    "note": "379 elimination\n\n8th Utah Elimination\n\n --Season 1 Elimination–\n Number: 1793 Day: 219",
+    "day": "38"
+  },
+  "49039": {
+    "name": "Sanpete",
+    "state": "Utah",
+    "date": "2026-12-04",
+    "note": "438 elimination\n\n10th Utah Elimination\n\n --Season 1 Elimination–\n Number: 2189 Day: 267",
+    "day": "44"
+  },
+  "49041": {
+    "name": "Sevier",
+    "state": "Utah",
+    "date": "2026-10-14",
+    "note": "118 elimination\n\n4th Utah Elimination\n\n --Season 1 Elimination–\n Number: 1355 Day: 166",
+    "day": "12"
+  },
+  "49045": {
+    "name": "Tooele",
+    "state": "Utah",
+    "date": "2026-10-16",
+    "note": "132 elimination\n\n5th Utah Elimination\n\n --Season 1 Elimination–\n Number: 2750 Day: 336",
+    "day": "14"
+  },
+  "49051": {
+    "name": "Wasatch",
+    "state": "Utah",
+    "date": "2026-10-22",
+    "note": "189 elimination\n\n7th Utah Elimination\n\n --Season 1 Elimination–\n Number: 1248 Day: 153",
+    "day": "19"
+  },
+  "49055": {
+    "name": "Wayne",
+    "state": "Utah",
+    "date": "2026-11-17",
+    "note": "396 elimination\n\n9th Utah Elimination\n\n --Season 1 Elimination–\n Number: 372 Day: 48",
+    "day": "40"
+  },
+  "50007": {
+    "name": "Chittenden",
+    "state": "Vermont",
+    "date": "2026-10-15",
+    "note": "128 elimination\n\n2nd Vermont Elimination\n\nBurlington Eliminated\n\n --Season 1 Elimination–\n Number: 2107 Day: 257",
+    "day": "13"
+  },
+  "50009": {
+    "name": "Essex",
+    "state": "Vermont",
+    "date": "2026-11-18",
+    "note": "417 elimination\n\n3rd Vermont Elimination\n\n --Season 1 Elimination–\n Number: 1725 Day: 211",
+    "day": "42"
+  },
+  "50025": {
+    "name": "Windham",
+    "state": "Vermont",
+    "date": "2026-10-01",
+    "note": "8th elimination\n\nFirst Vermont Elimination\n\n--Season 1 Elimination--\nNumber: 1629\nDay: 200",
+    "day": "1"
+  },
+  "51007": {
+    "name": "Amelia",
+    "state": "Virginia",
+    "date": "2026-11-23",
+    "note": "453 elimination\n\n16th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 3055 Day: 372",
+    "day": "46"
+  },
+  "51033": {
+    "name": "Caroline",
+    "state": "Virginia",
+    "date": "2026-11-27",
+    "note": "512 elimination\n\n20th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 2174 Day: 4265",
+    "day": "50"
+  },
+  "51045": {
+    "name": "Craig",
+    "state": "Virginia",
+    "date": "2026-10-16",
+    "note": "138 elimination\n\n7th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 1915 Day: 235",
+    "day": "14"
+  },
+  "51073": {
+    "name": "Gloucester",
+    "state": "Virginia",
+    "date": "2026-11-23",
+    "note": "459 elimination\n\n17th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 14 Day: 2",
+    "day": "46"
+  },
+  "51077": {
+    "name": "Grayson",
+    "state": "Virginia",
+    "date": "2026-10-16",
+    "note": "136 elimination\n\n6th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 311 Day: 40",
+    "day": "14"
+  },
+  "51093": {
+    "name": "Isle of Wight",
+    "state": "Virginia",
+    "date": "2026-11-27",
+    "note": "492 elimination\n\n18th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 2283 Day: 279",
+    "day": "50"
+  },
+  "51097": {
+    "name": "King and Queen",
+    "state": "Virginia",
+    "date": "2026-10-09",
+    "note": "69 elimination\n\n4th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 2680 Day: 327",
+    "day": "7"
+  },
+  "51099": {
+    "name": "King George",
+    "state": "Virginia",
+    "date": "2026-10-25",
+    "note": "207 elimination\n\n9th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 883 Day: 109",
+    "day": "21"
+  },
+  "51105": {
+    "name": "Lee",
+    "state": "Virginia",
+    "date": "2026-10-03",
+    "note": "29th elimination\n\nFirst Virginia Elimination\n\n--Season 1 Elimination--\nNumber: 531\nDay: 66",
+    "day": "3"
+  },
+  "51113": {
+    "name": "Madison",
+    "state": "Virginia",
+    "date": "2026-11-27",
+    "note": "495 elimination\n\n19th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 2174 Day: 265",
+    "day": "50"
+  },
+  "51137": {
+    "name": "Orange",
+    "state": "Virginia",
+    "date": "2026-10-12",
+    "note": "92 elimination\n\n5th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 2304 Day: 282",
+    "day": "10"
+  },
+  "51157": {
+    "name": "Rappahannock",
+    "state": "Virginia",
+    "date": "2026-10-22",
+    "note": "182 elimination\n\n8th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 943 Day: 116",
+    "day": "19"
+  },
+  "51165": {
+    "name": "Rockingham",
+    "state": "Virginia",
+    "date": "2026-10-03",
+    "note": "30th elimination\n\nSecond Virginia Elimination\n\n--Season 1 Elimination--\nNumber: 427\nDay: 53",
+    "day": "3"
+  },
+  "51173": {
+    "name": "Smyth",
+    "state": "Virginia",
+    "date": "2026-11-04",
+    "note": "293 elimination\n\n11th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 1280 Day: 157",
+    "day": "30"
+  },
+  "51570": {
+    "name": "Colonial Heights",
+    "state": "Virginia",
+    "date": "2026-11-11",
+    "note": "355 elimination\n\n13th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 1265 Day: 155",
+    "day": "36"
+  },
+  "51620": {
+    "name": "Franklin",
+    "state": "Virginia",
+    "date": "2026-11-05",
+    "note": "310 elimination\n\n12th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 302 Day: 39",
+    "day": "31"
+  },
+  "51650": {
+    "name": "Hampton",
+    "state": "Virginia",
+    "date": "2026-11-03",
+    "note": "287 elimination\n\n10th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 853 Day: 105",
+    "day": "29"
+  },
+  "51678": {
+    "name": "Lexington",
+    "state": "Virginia",
+    "date": "2026-10-07",
+    "note": "58 elimination\n\n3rd Virginia Elimination\n\n --Season 1 Elimination–\n Number: 1086 Day: 134",
+    "day": "6"
+  },
+  "51750": {
+    "name": "Radford",
+    "state": "Virginia",
+    "date": "2026-11-13",
+    "note": "375 elimination\n\n14th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 1346 Day: 165",
+    "day": "38"
+  },
+  "51790": {
+    "name": "Staunton",
+    "state": "Virginia",
+    "date": "2026-11-18",
+    "note": "420 elimination\n\n15th Virginia Elimination\n\n --Season 1 Elimination–\n Number: 172 Day: 23",
+    "day": "42"
+  },
+  "53005": {
+    "name": "Benton",
+    "state": "Washington",
+    "date": "2026-11-15",
+    "note": "389 elimination\n\n3rd Washington Elimination\n\nKennewick Eliminated\n\n --Season 1 Elimination–\n Number: 1010 Day: 124",
+    "day": "39"
+  },
+  "53023": {
+    "name": "Garfield",
+    "state": "Washington",
+    "date": "2026-11-18",
+    "note": "419 elimination\n\n4th Washington Elimination\n\n --Season 1 Elimination–\n Number: 2321 Day: 284",
+    "day": "42"
+  },
+  "53027": {
+    "name": "Grays Harbor",
+    "state": "Washington",
+    "date": "2026-11-01",
+    "note": "266 elimination\n\n2nd Washington Elimination\n\n --Season 1 Elimination–\n Number: 2612 Day: 318",
+    "day": "27"
+  },
+  "53047": {
+    "name": "Okanogan",
+    "state": "Washington",
+    "date": "2026-10-14",
+    "note": "140 elimination\n\n1st Washington Elimination\n\n --Season 1 Elimination–\n Number: 499 Day: 62",
+    "day": "14"
+  },
+  "54007": {
+    "name": "Braxton",
+    "state": "West Virginia",
+    "date": "2026-10-15",
+    "note": "126 elimination\n\n2nd West Virginia Elimination\n\n --Season 1 Elimination–\n Number: 1847 Day: 226",
+    "day": "13"
+  },
+  "54009": {
+    "name": "Brooke",
+    "state": "West Virginia",
+    "date": "2026-10-21",
+    "note": "179 elimination\n\n3rd West Virginia Elimination\n\n --Season 1 Elimination–\n Number: 1091 Day: 135",
+    "day": "18"
+  },
+  "54037": {
+    "name": "Jefferson",
+    "state": "West Virginia",
+    "date": "2026-10-07",
+    "note": "51 elimination\n\n1st West Virginia Elimination\n\n --Season 1 Elimination–\n Number: 559 Day: 70",
+    "day": "6"
+  },
+  "54045": {
+    "name": "Logan",
+    "state": "West Virginia",
+    "date": "2026-11-09",
+    "note": "332 elimination\n\n5th West Virginia Elimination\n\n --Season 1 Elimination–\n Number: 3125 Day: 381",
+    "day": "34"
+  },
+  "54061": {
+    "name": "Monongalia",
+    "state": "West Virginia",
+    "date": "2026-11-24",
+    "note": "461 elimination\n\n6th West Virginia Elimination\n\n --Season 1 Elimination–\n Number: 3143 Day: 383\n-West Virginia Eliminated-\n-3rd Place-",
+    "day": "47"
+  },
+  "54063": {
+    "name": "Monroe",
+    "state": "West Virginia",
+    "date": "2026-11-27",
+    "note": "501 elimination\n\n7th West Virginia Elimination\n\n --Season 1 Elimination–\n Number: @ Day: @",
+    "day": "50"
+  },
+  "54095": {
+    "name": "Tyler",
+    "state": "West Virginia",
+    "date": "2026-10-27",
+    "note": "225 elimination\n\n4th West Virginia Elimination\n\n --Season 1 Elimination–\n Number: 1955 Day: 240",
+    "day": "23"
+  },
+  "55007": {
+    "name": "Bayfield",
+    "state": "Wisconsin",
+    "date": "2026-11-18",
+    "note": "416 elimination\n\n10th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 2354 Day: 288",
+    "day": "42"
+  },
+  "55009": {
+    "name": "Brown",
+    "state": "Wisconsin",
+    "date": "2026-11-26",
+    "note": "487 elimination\n\n13th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 126 Day: 17",
+    "day": "49"
+  },
+  "55013": {
+    "name": "Burnett",
+    "state": "Wisconsin",
+    "date": "2026-10-06",
+    "note": "49 elimination\n\n1st Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 1946 Day: 238",
+    "day": "49"
+  },
+  "55035": {
+    "name": "Eau Claire",
+    "state": "Wisconsin",
+    "date": "2026-11-27",
+    "note": "507 elimination\n\n14th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 1765 Day: 216",
+    "day": "50"
+  },
+  "55047": {
+    "name": "Green Lake",
+    "state": "Wisconsin",
+    "date": "2026-11-22",
+    "note": "442 elimination\n\n11th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 375 Day: 48",
+    "day": "45"
+  },
+  "55063": {
+    "name": "La Crosse",
+    "state": "Wisconsin",
+    "date": "2026-10-19",
+    "note": "155 elimination\n\n6th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 2870 Day: 350",
+    "day": "16"
+  },
+  "55065": {
+    "name": "Lafayette",
+    "state": "Wisconsin",
+    "date": "2026-10-14",
+    "note": "112 elimination\n\n4th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 1513 Day: 186",
+    "day": "12"
+  },
+  "55067": {
+    "name": "Langlade",
+    "state": "Wisconsin",
+    "date": "2026-10-07",
+    "note": "60 elimination\n\n2nd Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 910 Day: 112",
+    "day": "6"
+  },
+  "55071": {
+    "name": "Manitowoc",
+    "state": "Wisconsin",
+    "date": "2026-11-17",
+    "note": "397 elimination\n\n9th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 2706 Day: 330",
+    "day": "40"
+  },
+  "55083": {
+    "name": "Oconto",
+    "state": "Wisconsin",
+    "date": "2026-10-29",
+    "note": "242 elimination\n\n7th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 1333 Day: 163",
+    "day": "25"
+  },
+  "55095": {
+    "name": "Polk",
+    "state": "Wisconsin",
+    "date": "2026-11-09",
+    "note": "333 elimination\n\n8th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 3133 Day: 382\n-Wisconsin Eliminated-",
+    "day": "34"
+  },
+  "55123": {
+    "name": "Vernon",
+    "state": "Wisconsin",
+    "date": "2026-10-13",
+    "note": "104 elimination\n\n3rd Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 2721 Day: 332",
+    "day": "11"
+  },
+  "55125": {
+    "name": "Vilas",
+    "state": "Wisconsin",
+    "date": "2026-10-16",
+    "note": "139 elimination\n\n5th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 2335 Day: 286",
+    "day": "14"
+  },
+  "55137": {
+    "name": "Waushara",
+    "state": "Wisconsin",
+    "date": "2026-11-24",
+    "note": "470 elimination\n\n12th Wisconsin Elimination\n\n --Season 1 Elimination–\n Number: 402 Day: 50",
+    "day": "47"
+  },
+  "56005": {
+    "name": "Campbell",
+    "state": "Wyoming",
+    "date": "2026-11-12",
+    "note": "370 elimination\n\n6th Wyoming Elimination\n\n --Season 1 Elimination–\n Number: 1782 Day: 218",
+    "day": "37"
+  },
+  "56015": {
+    "name": "Goshen",
+    "state": "Wyoming",
+    "date": "2026-10-23",
+    "note": "199 elimination\n\n3rd Wyoming Elimination\n\n --Season 1 Elimination–\n Number: 2358 Day: 288",
+    "day": "20"
+  },
+  "56031": {
+    "name": "Platte",
+    "state": "Wyoming",
+    "date": "2026-10-22",
+    "note": "183 elimination\n\n2nd Wyoming Elimination\n\n --Season 1 Elimination–\n Number: 2198 Day: 268",
+    "day": "19"
+  },
+  "56033": {
+    "name": "Sheridan",
+    "state": "Wyoming",
+    "date": "2026-11-11",
+    "note": "359 elimination\n\n5th Wyoming Elimination\n\n --Season 1 Elimination–\n Number: 1476 Day: 181",
+    "day": "36"
+  },
+  "56041": {
+    "name": "Uinta",
+    "state": "Wyoming",
+    "date": "2026-10-29",
+    "note": "241 elimination\n\n4th Wyoming Elimination\n\n --Season 1 Elimination–\n Number: 1067 Day: 132",
+    "day": "25"
+  },
+  "56045": {
+    "name": "Weston",
+    "state": "Wyoming",
+    "date": "2026-10-19",
+    "note": "157 elimination\n\n1st Wyoming Elimination\n\n --Season 1 Elimination–\n Number: 2244 Day: 274",
+    "day": "16"
+  },
+  "60010": {
+    "name": "Eastern",
+    "state": "American Samoa",
+    "date": "2026-10-26",
+    "note": "218 elimination\n\n1st American Samoa Elimination\n\nPago Pago Eliminated",
+    "day": "22"
+  },
+  "66010": {
+    "name": "Guam",
+    "state": "Guam",
+    "date": "2026-11-19",
+    "note": "-GUAM ELIMINATED-\n\n421 elimination\n\nOnly Guam Elimination\n\nHagåtña Eliminated",
+    "day": "43"
+  },
+  "69085": {
+    "name": "Northern Islands",
+    "state": "Northern Mariana Islands",
+    "date": "2026-10-13",
+    "note": "108 elimination\n\n1st Northern Mariana Island Elimination",
+    "day": "108"
+  },
+  "72001": {
+    "name": "Adjuntas",
+    "state": "Puerto Rico",
+    "date": "2026-11-13",
+    "note": "371 elimination\n\n13th Puerto Rico Elimination",
+    "day": "38"
+  },
+  "72005": {
+    "name": "Aguadilla",
+    "state": "Puerto Rico",
+    "date": "2026-10-11",
+    "note": "86 elimination\n\n3rd Puerto Rico Elimination",
+    "day": "9"
+  },
+  "72023": {
+    "name": "Cabo Rojo",
+    "state": "Puerto Rico",
+    "date": "2026-10-26",
+    "note": "211 elimination\n\n8th Puerto Rico Elimination",
+    "day": "22"
+  },
+  "72029": {
+    "name": "Canóvanas",
+    "state": "Puerto Rico",
+    "date": "2026-10-14",
+    "note": "120 elimination\n\n4th Puerto Rico Elimination",
+    "day": "12"
+  },
+  "72039": {
+    "name": "Ciales",
+    "state": "Puerto Rico",
+    "date": "2026-11-10",
+    "note": "343 elimination\n\n11th Puerto Rico Elimination",
+    "day": "35"
+  },
+  "72043": {
+    "name": "Coamo",
+    "state": "Puerto Rico",
+    "date": "2026-11-12",
+    "note": "483 elimination\n\n14th Puerto Rico Elimination",
+    "day": "49"
+  },
+  "72061": {
+    "name": "Guaynabo",
+    "state": "Puerto Rico",
+    "date": "2026-10-25",
+    "note": "203 elimination\n\n7th Puerto Rico Elimination",
+    "day": "21"
+  },
+  "72067": {
+    "name": "Hormigueros",
+    "state": "Puerto Rico",
+    "date": "2026-10-16",
+    "note": "147 elimination\n\n5th Puerto Rico Elimination",
+    "day": "15"
+  },
+  "72091": {
+    "name": "Manatí",
+    "state": "Puerto Rico",
+    "date": "2026-10-08",
+    "note": "67 elimination\n\n2nd Puerto Rico Elimination",
+    "day": "7"
+  },
+  "72099": {
+    "name": "Moca",
+    "state": "Puerto Rico",
+    "date": "2026-11-11",
+    "note": "356 elimination\n\n12th Puerto Rico Elimination",
+    "day": "36"
+  },
+  "72117": {
+    "name": "Rincón",
+    "state": "Puerto Rico",
+    "date": "2026-11-03",
+    "note": "288 elimination\n\n10th Puerto Rico Elimination",
+    "day": "29"
+  },
+  "72123": {
+    "name": "Salinas",
+    "state": "Puerto Rico",
+    "date": "2026-10-30",
+    "note": "251 elimination\n\n9th Puerto Rico Elimination\n\n --Season 1 Elimination–\n Number: @ Day: @",
+    "day": "26"
+  },
+  "72133": {
+    "name": "Santa Isabel",
+    "state": "Puerto Rico",
+    "date": "2026-10-20",
+    "note": "166 elimination\n\n6th Puerto Rico Elimination",
+    "day": "17"
+  },
+  "72153": {
+    "name": "Yauco",
+    "state": "Puerto Rico",
+    "date": "2026-10-02",
+    "note": "19th elimination\n\nFirst Puerto Rico Elimination",
+    "day": "2"
+  },
+  "01093": {
+    "name": "Marion",
+    "state": "Alabama",
+    "date": "2026-10-01",
+    "note": "First Elimination of the season\n\nFirst Alabama Elimination\n\n--Season 1 Elimination--\nNumber: 2413\nDay: 295",
+    "day": "1"
+  },
+  "02050": {
+    "name": "Bethel",
+    "state": "Alaska",
+    "date": "2026-11-06",
+    "note": "313 elimination\n\n3rd Alaska Elimination\n\nHonolulu Eliminated\n\n --Season 1 Elimination–\n Number: 2330 Day: 285",
+    "day": "32"
+  },
+  "02105": {
+    "name": "Hoonah-Angoon",
+    "state": "Alaska",
+    "date": "2026-11-03",
+    "note": "289 elimination\n\n2nd Alaska Elimination\n\n --Season 1 Elimination–\n Number: 1633 Day: 200",
+    "day": "29"
+  },
+  "02240": {
+    "name": "Southeast Fairbanks",
+    "state": "Alaska",
+    "date": "2026-10-19",
+    "note": "151 elimination\n\n1st Alaska Elimination\n\n --Season 1 Elimination–\n Number: 1541 Day: 189",
+    "day": "16"
+  },
+  "04005": {
+    "name": "Coconino",
+    "state": "Arizona",
+    "date": "2026-11-26",
+    "note": "490 elimination\n\n4th Arizona Elimination\n\n --Season 1 Elimination–\n Number: @ Day: @",
+    "day": "49"
+  },
+  "04011": {
+    "name": "Greenlee",
+    "state": "Arizona",
+    "date": "2026-11-08",
+    "note": "322 elimination\n\n2nd Arizona Elimination\n\n --Season 1 Elimination–\n Number: 347 Day: 45",
+    "day": "33"
+  },
+  "04015": {
+    "name": "Mohave",
+    "state": "Arizona",
+    "date": "2026-11-23",
+    "note": "457 elimination\n\n3rd Arizona Elimination\n\n --Season 1 Elimination–\n Number: 488 Day: 61",
+    "day": "46"
+  },
+  "04023": {
+    "name": "Santa Cruz",
+    "state": "Arizona",
+    "date": "2026-11-06",
+    "note": "319 elimination\n\n1st Arizona Elimination\n\n --Season 1 Elimination–\n Number: 1303 Day: 160",
+    "day": "32"
+  },
+  "05041": {
+    "name": "Desha",
+    "state": "Arkansas",
+    "date": "2026-10-03",
+    "note": "24th elimination\n\nFirst Arkansas Elimination\n\n--Season 1 Elimination--\nNumber: 2280\nDay: 279",
+    "day": "3"
+  },
+  "06007": {
+    "name": "Butte",
+    "state": "California",
+    "date": "2026-10-06",
+    "note": "50 elimination\n\n1st California Elimination\n\n --Season 1 Elimination–\n Number: 1215 Day: 150",
+    "day": "5"
+  },
+  "06013": {
+    "name": "Contra Costa",
+    "state": "California",
+    "date": "2026-11-27",
+    "note": "493 elimination\n\n6th California Elimination\n\n --Season 1 Elimination–\n Number: 2567 Day: 313",
+    "day": "50"
+  },
+  "06033": {
+    "name": "Lake",
+    "state": "California",
+    "date": "2026-10-26",
+    "note": "217 elimination\n\n2nd California Elimination\n\n --Season 1 Elimination–\n Number: 2282 Day: 279",
+    "day": "22"
+  },
+  "06059": {
+    "name": "Orange",
+    "state": "California",
+    "date": "2026-11-11",
+    "note": "357 elimination\n\n4th California Elimination\n\nAnaheim Eliminated\n\n --Season 1 Elimination–\n Number: 3111 Day: 379",
+    "day": "36"
+  },
+  "06075": {
+    "name": "San Francisco",
+    "state": "California",
+    "date": "2026-10-28",
+    "note": "233 elimination\n\n3rd California Elimination\n\nSan Fransisco Eliminated\n\n --Season 1 Elimination–\n Number: 2647 Day: 323",
+    "day": "24"
+  },
+  "06083": {
+    "name": "Santa Barbara",
+    "state": "California",
+    "date": "2026-11-20",
+    "note": "431 elimination\n\n5th California Elimination\n\n --Season 1 Elimination–\n Number: 2237 Day: 273",
+    "day": "44"
+  },
+  "08015": {
+    "name": "Chaffee",
+    "state": "Colorado",
+    "date": "2026-10-16",
+    "note": "135 elimination\n\n5th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 463 Day: 58",
+    "day": "14"
+  },
+  "08021": {
+    "name": "Conejos",
+    "state": "Colorado",
+    "date": "2026-11-09",
+    "note": "336 elimination\n\n11th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 17311 Day: 212",
+    "day": "34"
+  },
+  "08023": {
+    "name": "Costilla",
+    "state": "Colorado",
+    "date": "2026-11-12",
+    "note": "361 elimination\n\n14th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 1523 Day: 187",
+    "day": "37"
+  },
+  "08025": {
+    "name": "Crowley",
+    "state": "Colorado",
+    "date": "2026-10-01",
+    "note": "2nd elimination\n\nFirst Colorado Elimination\n\n--Season 1 Elimination--\nNumber: 2806\nDay: 343",
+    "day": "1"
+  },
+  "08035": {
+    "name": "Douglas",
+    "state": "Colorado",
+    "date": "2026-10-25",
+    "note": "209 elimination\n\n8th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 1864 Day: 228",
+    "day": "21"
+  },
+  "08039": {
+    "name": "Elbert",
+    "state": "Colorado",
+    "date": "2026-11-11",
+    "note": "351 elimination\n\n12th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 2884 Day: 251",
+    "day": "36"
+  },
+  "08041": {
+    "name": "El Paso",
+    "state": "Colorado",
+    "date": "2026-10-30",
+    "note": "255 elimination\n\n10th Colorado Elimination\n\nColorado Springs Eliminated\n\n --Season 1 Elimination–\n Number: 2992 Day: 364\n-Colorado Eliminated-",
+    "day": "26"
+  },
+  "08049": {
+    "name": "Grand",
+    "state": "Colorado",
+    "date": "2026-11-11",
+    "note": "354 elimination\n\n13th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 2634 Day: 321",
+    "day": "36"
+  },
+  "08057": {
+    "name": "Jackson",
+    "state": "Colorado",
+    "date": "2026-10-03",
+    "note": "23rd elimination\n\nSecond Colorado Elimination\n\n--Season 1 Elimination--\nNumber: 1857\nDay: 227",
+    "day": "3"
+  },
+  "08067": {
+    "name": "La Plata",
+    "state": "Colorado",
+    "date": "2026-10-09",
+    "note": "71 elimination\n\n4th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 2749 Day: 336",
+    "day": "8"
+  },
+  "08075": {
+    "name": "Logan",
+    "state": "Colorado",
+    "date": "2026-10-23",
+    "note": "198 elimination\n\n6th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 2704 Day: 330",
+    "day": "20"
+  },
+  "08083": {
+    "name": "Montezuma",
+    "state": "Colorado",
+    "date": "2026-10-27",
+    "note": "221 elimination\n\n9th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 2245 Day: 274",
+    "day": "23"
+  },
+  "08109": {
+    "name": "Saguache",
+    "state": "Colorado",
+    "date": "2026-10-25",
+    "note": "206 elimination\n\n7th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 2790 Day: 341",
+    "day": "21"
+  },
+  "08111": {
+    "name": "San Juan",
+    "state": "Colorado",
+    "date": "2026-10-05",
+    "note": "38 elimination\n\n3rd Colorado Elimination\n\n --Season 1 Elimination–\n Number: 1472 Day: 181",
+    "day": "4"
+  },
+  "08121": {
+    "name": "Washington",
+    "state": "Colorado",
+    "date": "2026-11-17",
+    "note": "408 elimination\n\n15th Colorado Elimination\n\n --Season 1 Elimination–\n Number: 629 Day: 78",
+    "day": "41"
+  },
+  "09170": {
+    "name": "South Central Region",
+    "state": "Connecticut",
+    "date": "2026-11-18",
+    "note": "414 elimination\n\n2nd Connecticut Elimination\n\nNew Haven Eliminated\n\n --Season 1 Elimination–\n Number: N/A Day: N/A",
+    "day": "42"
+  },
+  "09190": {
+    "name": "Western Region",
+    "state": "Connecticut",
+    "date": "2026-11-06",
+    "note": "316 elimination\n\n1st Connecticut Elimination\n\n --Season 1 Elimination–\n Number: N/A Day: N/A",
+    "day": "32"
+  }
+}
